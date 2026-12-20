@@ -107,7 +107,4 @@ Accuracy показывает долю правильных ответов. Macr
 
 [Контрольный список проекта](CHECKLIST.md) связывает этапы с файлами для проверки.
 
-## Что здесь моё
-
-
 Проект подготовлен по материалам [курса А. А. Дуркина](https://github.com/AnatoDu/Computer_Vision) для этапов [ЛР4](https://github.com/AnatoDu/Computer_Vision/blob/main/docs/ЛР4.md), [ЛР5](https://github.com/AnatoDu/Computer_Vision/blob/main/docs/ЛР5.md) и [ЛР6](https://github.com/AnatoDu/Computer_Vision/blob/main/docs/ЛР6.md).
